@@ -8,7 +8,7 @@ Projeto voltado à organização, ao planejamento e ao controle da manutenção 
 
 > 🔒 **Sumário público.** Este repositório apresenta apenas o sumário e a visão geral do manual. O documento completo é privado e não está disponível para download público.
 >
-> 📩 **Para solicitar o manual completo, entre em contato com o autor** pelo [LinkedIn](https://www.linkedin.com/in/carlos-alberto-rodrigues-b9a0b8221) ou pelo e-mail rodriguesnams@gmail.com.
+> 📩 **Para solicitar o manual completo, entre em contato com o autor** pelo [LinkedIn](https://www.linkedin.com/in/carlos-rodrigues-811b17236) ou pelo e-mail rodriguesnams@gmail.com.
 
 ## Objetivo
 
@@ -52,4 +52,4 @@ Documento em evolução, sujeito a revisões e melhorias.
 
 ## Solicitar o documento completo
 
-O restante do manual é privado. Interessados devem solicitar o acesso diretamente ao autor, Carlos GTI, pelo [LinkedIn](https://www.linkedin.com/in/carlos-alberto-rodrigues-b9a0b8221) ou pelo e-mail rodriguesnams@gmail.com.
+O restante do manual é privado. Interessados devem solicitar o acesso diretamente ao autor, Carlos GTI, pelo [LinkedIn](https://www.linkedin.com/in/carlos-rodrigues-811b17236) ou pelo e-mail rodriguesnams@gmail.com.
